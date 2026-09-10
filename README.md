@@ -395,4 +395,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0146-lru-cache](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0146-lru-cache) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
+## Backtracking
+|  |
+| ------- |
+| [0052-n-queens-ii](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0052-n-queens-ii) |
+## Algorithm X
+|  |
+| ------- |
+| [0052-n-queens-ii](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0052-n-queens-ii) |
 <!---LeetCode Topics End-->
