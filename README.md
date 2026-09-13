@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0031-next-permutation) |
 | [0035-search-insert-position](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0035-search-insert-position) |
+| [0037-sudoku-solver](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0037-sudoku-solver) |
 | [0041-first-missing-positive](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0041-first-missing-positive) |
 | [0042-trapping-rain-water](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0042-trapping-rain-water) |
 | [0048-rotate-image](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0048-rotate-image) |
@@ -170,6 +171,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0037-sudoku-solver](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0037-sudoku-solver) |
 | [0041-first-missing-positive](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0128-longest-consecutive-sequence) |
@@ -338,6 +340,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0037-sudoku-solver) |
 | [0048-rotate-image](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0048-rotate-image) |
 | [0059-spiral-matrix-ii](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0059-spiral-matrix-ii) |
 | [0835-image-overlap](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0835-image-overlap) |
@@ -404,9 +407,15 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0037-sudoku-solver) |
 | [0052-n-queens-ii](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0052-n-queens-ii) |
 ## Algorithm X
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0037-sudoku-solver) |
 | [0052-n-queens-ii](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0052-n-queens-ii) |
+## Dancing Links
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0037-sudoku-solver) |
 <!---LeetCode Topics End-->
