@@ -93,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0503-next-greater-element-ii](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0503-next-greater-element-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0560-subarray-sum-equals-k) |
 | [0643-maximum-average-subarray-i](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0643-maximum-average-subarray-i) |
+| [0835-image-overlap](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0835-image-overlap) |
 | [0896-monotonic-array](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0896-monotonic-array) |
 | [0961-n-repeated-element-in-size-2n-array](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0961-n-repeated-element-in-size-2n-array) |
 | [0989-add-to-array-form-of-integer](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0989-add-to-array-form-of-integer) |
@@ -339,6 +340,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0048-rotate-image](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0048-rotate-image) |
 | [0059-spiral-matrix-ii](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0059-spiral-matrix-ii) |
+| [0835-image-overlap](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0835-image-overlap) |
 | [2022-convert-1d-array-into-2d-array](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/2022-convert-1d-array-into-2d-array) |
 ## Prefix Sum
 |  |
