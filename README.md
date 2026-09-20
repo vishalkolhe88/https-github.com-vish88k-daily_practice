@@ -165,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2496-maximum-value-of-a-string-in-an-array](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/2496-maximum-value-of-a-string-in-an-array) |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/2904-shortest-and-lexicographically-smallest-beautiful-string) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/3090-maximum-length-substring-with-two-occurrences) |
+| [3498-reverse-degree-of-a-string](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/3498-reverse-degree-of-a-string) |
 | [3703-remove-k-balanced-substrings](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/3703-remove-k-balanced-substrings) |
 ## Monotonic Stack
 |  |
@@ -325,6 +326,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2161-partition-array-according-to-given-pivot](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2181-merge-nodes-in-between-zeros](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/2181-merge-nodes-in-between-zeros) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/3069-distribute-elements-into-two-arrays-i) |
+| [3498-reverse-degree-of-a-string](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/3498-reverse-degree-of-a-string) |
 | [3703-remove-k-balanced-substrings](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/3703-remove-k-balanced-substrings) |
 ## String Matching
 |  |
