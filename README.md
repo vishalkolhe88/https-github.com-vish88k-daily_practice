@@ -146,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0058-length-of-last-word) |
 | [0067-add-binary](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0067-add-binary) |
+| [0131-palindrome-partitioning](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0131-palindrome-partitioning) |
 | [0168-excel-sheet-column-title](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0168-excel-sheet-column-title) |
 | [0242-valid-anagram](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0344-reverse-string) |
@@ -242,6 +243,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0005-longest-palindromic-substring) |
 | [0042-trapping-rain-water](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0042-trapping-rain-water) |
+| [0131-palindrome-partitioning](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0131-palindrome-partitioning) |
 | [0152-maximum-product-subarray](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0152-maximum-product-subarray) |
 | [0392-is-subsequence](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0392-is-subsequence) |
 | [0509-fibonacci-number](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0509-fibonacci-number) |
@@ -426,6 +428,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0039-combination-sum](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0040-combination-sum-ii) |
 | [0052-n-queens-ii](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0052-n-queens-ii) |
+| [0131-palindrome-partitioning](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0131-palindrome-partitioning) |
 ## Algorithm X
 |  |
 | ------- |
