@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0146-lru-cache](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0146-lru-cache) |
 | [0234-palindrome-linked-list](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0234-palindrome-linked-list) |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
+| [0707-design-linked-list](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0707-design-linked-list) |
 | [1669-merge-in-between-linked-lists](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/1669-merge-in-between-linked-lists) |
 | [2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/2058-find-the-minimum-and-maximum-number-of-nodes-between-critical-points) |
 | [2181-merge-nodes-in-between-zeros](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/2181-merge-nodes-in-between-zeros) |
@@ -292,6 +293,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0146-lru-cache](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0146-lru-cache) |
 | [0225-implement-stack-using-queues](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0225-implement-stack-using-queues) |
 | [0232-implement-queue-using-stacks](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0232-implement-queue-using-stacks) |
+| [0707-design-linked-list](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0707-design-linked-list) |
 ## Queue
 |  |
 | ------- |
