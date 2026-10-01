@@ -1,32 +1,30 @@
 class Solution {
 public:
     bool isValid(string s) {
-        stack<char>st;
+        stack<int>stack;
+       
 
-            for(int i=0; i<s.size();i++){
-                char ch=s[i];
-                if(ch=='('||ch=='['||ch=='{'){
-                    st.push(ch);
-                }
-                else{
-                    if(st.empty()){
-                        return false;
-                    }
-                    //match
-                    if(ch==')' && st.top()=='(' || ch==']' && st.top()=='['|| ch=='}'&& st.top ()=='{'){
-                        st.pop();
-                    }
-                    else{
-                        return false;
-                    }
-                    
-                }
+        for(int i=0;i<s.size();i++){
+            if(s[i]=='(' || s[i]=='[' || s[i]=='{'){
+                stack.push(s[i]);
             }
-            if(st.empty()){
-                return true;
-            }
-            else{
+           else{
+            if(stack.empty()){
                 return false;
+            }
+             if(s[i]==')' && stack.top()=='(' ||
+               s[i]=='}' && stack.top()=='{' ||
+               s[i]==']' && stack.top()=='[')
+               stack.pop();
+             else{
+               return false;
              }
-         }
-    };
+           }
+        }
+        
+        if(stack.empty()){
+            return true;
+        }
+       return false;
+    }
+};
