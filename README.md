@@ -153,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0067-add-binary) |
 | [0131-palindrome-partitioning](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0131-palindrome-partitioning) |
 | [0168-excel-sheet-column-title](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0168-excel-sheet-column-title) |
+| [0205-isomorphic-strings](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0344-reverse-string) |
 | [0383-ransom-note](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0383-ransom-note) |
@@ -193,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0128-longest-consecutive-sequence) |
 | [0146-lru-cache](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0146-lru-cache) |
+| [0205-isomorphic-strings](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0242-valid-anagram) |
