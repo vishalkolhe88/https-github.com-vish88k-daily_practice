@@ -114,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0989-add-to-array-form-of-integer](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0989-add-to-array-form-of-integer) |
 | [1089-duplicate-zeros](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/1089-duplicate-zeros) |
 | [1095-find-in-mountain-array](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/1095-find-in-mountain-array) |
+| [1267-count-servers-that-communicate](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/1267-count-servers-that-communicate) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1470-shuffle-the-array](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/1470-shuffle-the-array) |
@@ -346,6 +347,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0347-top-k-frequent-elements) |
 | [0383-ransom-note](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0387-first-unique-character-in-a-string) |
+| [1267-count-servers-that-communicate](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/1267-count-servers-that-communicate) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/1394-find-lucky-integer-in-an-array) |
 | [1512-number-of-good-pairs](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/1512-number-of-good-pairs) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
@@ -396,6 +398,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0048-rotate-image](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0048-rotate-image) |
 | [0059-spiral-matrix-ii](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0059-spiral-matrix-ii) |
 | [0835-image-overlap](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0835-image-overlap) |
+| [1267-count-servers-that-communicate](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/1267-count-servers-that-communicate) |
 | [1672-richest-customer-wealth](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/1672-richest-customer-wealth) |
 | [2022-convert-1d-array-into-2d-array](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/2022-convert-1d-array-into-2d-array) |
 ## Prefix Sum
@@ -446,6 +449,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0128-longest-consecutive-sequence) |
+| [1267-count-servers-that-communicate](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/1267-count-servers-that-communicate) |
 ## Monotonic Queue
 |  |
 | ------- |
@@ -458,6 +462,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
+| [1267-count-servers-that-communicate](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/1267-count-servers-that-communicate) |
 ## Doubly-Linked List
 |  |
 | ------- |
@@ -506,4 +511,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0347-top-k-frequent-elements) |
+## Breadth-First Search
+|  |
+| ------- |
+| [1267-count-servers-that-communicate](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/1267-count-servers-that-communicate) |
 <!---LeetCode Topics End-->
