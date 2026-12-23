@@ -134,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/2161-partition-array-according-to-given-pivot) |
+| [2256-minimum-average-difference](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/2256-minimum-average-difference) |
 | [2295-replace-elements-in-an-array](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/2295-replace-elements-in-an-array) |
 | [2496-maximum-value-of-a-string-in-an-array](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/2496-maximum-value-of-a-string-in-an-array) |
 | [2656-maximum-sum-with-exactly-k-elements](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/2656-maximum-sum-with-exactly-k-elements) |
@@ -426,6 +427,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0560-subarray-sum-equals-k](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0560-subarray-sum-equals-k) |
 | [1480-running-sum-of-1d-array](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/1480-running-sum-of-1d-array) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [2256-minimum-average-difference](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/2256-minimum-average-difference) |
 | [3903-smallest-stable-index-i](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/3904-smallest-stable-index-ii) |
 ## Heap (Priority Queue)
