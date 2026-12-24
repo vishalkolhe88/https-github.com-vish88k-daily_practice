@@ -260,6 +260,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0258-add-digits) |
 | [0268-missing-number](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0319-bulb-switcher) |
 | [0412-fizz-buzz](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0415-add-strings) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0453-minimum-moves-to-equal-array-elements) |
@@ -540,4 +541,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0584-find-customer-referee](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0584-find-customer-referee) |
 | [1757-recyclable-and-low-fat-products](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/1757-recyclable-and-low-fat-products) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
