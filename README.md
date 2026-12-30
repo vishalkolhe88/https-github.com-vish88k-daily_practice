@@ -149,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3727-maximum-alternating-sum-of-squares](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/3731-find-missing-elements) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3842-toggle-light-bulbs](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/3842-toggle-light-bulbs) |
 | [3866-first-unique-even-element](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/3866-first-unique-even-element) |
 | [3875-construct-uniform-parity-array-i](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/3876-construct-uniform-parity-array-ii) |
@@ -248,6 +249,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/3842-toggle-light-bulbs) |
 | [3866-first-unique-even-element](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/3866-first-unique-even-element) |
 ## Math
 |  |
@@ -320,6 +322,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/3731-find-missing-elements) |
+| [3842-toggle-light-bulbs](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/3842-toggle-light-bulbs) |
 ## Binary Search
 |  |
 | ------- |
@@ -392,6 +395,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3498-reverse-degree-of-a-string](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3703-remove-k-balanced-substrings](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/3703-remove-k-balanced-substrings) |
+| [3842-toggle-light-bulbs](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/vish88k/https-github.com-vish88k-daily_practice/tree/master/3894-traffic-signal-color) |
 ## String Matching
 |  |
